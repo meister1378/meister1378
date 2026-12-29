@@ -26,7 +26,7 @@
   <tr><td align="center">8등</td><td>선물 배송 경로 최적화 경진대회</td><td>241팀 · 상위 3%</td><td align="center"><a href="https://dacon.io/competitions/official/236437/overview/description">🔗</a></td></tr>
   <tr><td align="center">30등</td><td>대구 교통사고 피해 예측 AI 경진대회</td><td>942팀 · 상위 3%</td><td align="center"><a href="https://dacon.io/competitions/official/236193/overview/description">🔗</a></td></tr>
   <tr><td align="center">14등</td><td>블랙박스 영상 기반 지능형 고의사고<br/>분석 모델 AI 경진대회</td><td>319팀 · 상위 4%</td><td align="center"><a href="https://dacon.io/competitions/official/236753/overview/description">🔗</a></td></tr>
-  <tr><td align="center">22등</td><td>HAI! Hecto AI Challenge (2025 하반기)<br/>— 채용 인재풀 등록</td><td>458팀 · 상위 4.8%</td><td align="center"><a href="https://dacon.io/competitions/official/236628/overview/description">🔗</a></td></tr>
+  <tr><td align="center">22등</td><td>HAI! Hecto AI Challenge (2025 하반기)<br/>→ 채용 인재풀 등록</td><td>458팀 · 상위 4.8%</td><td align="center"><a href="https://dacon.io/competitions/official/236628/overview/description">🔗</a></td></tr>
   <tr><td align="center">41등</td><td>제3회 국민대학교 AI빅데이터 분석 경진대회</td><td>961팀 · 상위 5%</td><td align="center"><a href="https://dacon.io/competitions/official/236619/overview/description">🔗</a></td></tr>
 </table>
 

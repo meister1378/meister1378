@@ -10,6 +10,36 @@
 <a href="mailto:meister1378@gmail.com"><img src="https://img.shields.io/badge/meister1378@gmail.com-EA4335?style=flat-square&logo=gmail&logoColor=white"/></a>
 <a href="https://dacon.io/myprofile/450101/home"><img src="https://img.shields.io/badge/DACON-참여%2014회%20·%20수상%204회-0B5FFF?style=flat-square"/></a>
 
+## 🏆 수상 내역
+
+🏆 표시는 수상한 대회입니다.
+
+| 순위 | 대회 | 규모 | 링크 |
+|:---:|---|---|:---:|
+| 🏆 **2등** | 서울시 평균 기온 예측 AI 해커톤 | 624팀 · 상위 0.3% | [🔗](https://dacon.io/competitions/official/236200/overview/description) |
+| 🏆 **3등** | 반도체 소자 이상 탐지 AI 경진대회 | 383팀 · 상위 0.7% | [🔗](https://dacon.io/competitions/official/236224/overview/description) |
+| 🏆 **4등** | SW중심대학 공동 AI 경진대회 (예선) | 192팀 · 상위 2% | [🔗](https://dacon.io/competitions/official/235902/overview/description) |
+| 🏆 **4등** | 코드 유사성 판단 시즌2 AI 경진대회 | 133팀 · 상위 3% | [🔗](https://dacon.io/competitions/official/236228/overview/description) |
+| 7등 | 2024 생명연구자원 AI활용 경진대회 | 940팀 · 상위 0.7% | [🔗](https://dacon.io/competitions/official/236355/overview/description) |
+| 8등 | 선물 배송 경로 최적화 경진대회 | 241팀 · 상위 3% | [🔗](https://dacon.io/competitions/official/236437/overview/description) |
+| 30등 | 대구 교통사고 피해 예측 AI 경진대회 | 942팀 · 상위 3% | [🔗](https://dacon.io/competitions/official/236193/overview/description) |
+| 14등 | 블랙박스 영상 기반 지능형 고의사고 분석 모델 AI 경진대회 | 319팀 · 상위 4% | [🔗](https://dacon.io/competitions/official/236753/overview/description) |
+| 22등 | HAI! Hecto AI Challenge (2025 하반기) — 채용 인재풀 등록 | 458팀 · 상위 4.8% | [🔗](https://dacon.io/competitions/official/236628/overview/description) |
+| 41등 | 제3회 국민대학교 AI빅데이터 분석 경진대회 | 961팀 · 상위 5% | [🔗](https://dacon.io/competitions/official/236619/overview/description) |
+
+<details>
+<summary>나머지 참여 이력 더보기</summary>
+<br/>
+
+| 순위 | 대회 | 규모 | 링크 |
+|:---:|---|---|:---:|
+| 114등 | 제주 특산물 가격 예측 AI 경진대회 | 1,093팀 · 상위 10% | [🔗](https://dacon.io/competitions/official/236176/overview/description) |
+| 40등 | HD현대 AI Challenge | 330팀 · 상위 12% | [🔗](https://dacon.io/competitions/official/236158/overview/description) |
+| 29등 | SW중심대학 공동 AI 경진대회 (본선) | 77팀 · 상위 37% | [🔗](https://dacon.io/competitions/official/235970/overview/description) |
+| 57등 | 뉴스 기사 레이블 복구 해커톤 | 129팀 · 상위 44% | [🔗](https://dacon.io/competitions/official/236159/overview/description) |
+
+</details>
+
 ## 🥇 Primary technology stack
 
 <img src="https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white"/> <img src="https://img.shields.io/badge/C%2B%2B-00599C?style=for-the-badge&logo=cplusplus&logoColor=white"/> <img src="https://img.shields.io/badge/PyTorch-EE4C2C?style=for-the-badge&logo=pytorch&logoColor=white"/> <img src="https://img.shields.io/badge/Hugging%20Face-FFD21E?style=for-the-badge&logo=huggingface&logoColor=black"/> <img src="https://img.shields.io/badge/Docker-2496ED?style=for-the-badge&logo=docker&logoColor=white"/>
@@ -29,33 +59,3 @@
 | [**OCR 모델 세대 교체**](https://github.com/meister1378/kocr-project) | 3단계 인식 파이프라인을 LoRA 파인튜닝 VL 모델 하나로 교체 | VL Model, LoRA |
 | [**Ontology Graph RAG**](https://github.com/meister1378/ontology-graph-RAG) | 지식 그래프 기반 RAG 모델 | Knowledge Graph, RAG |
 | [**Face Pseudonymization**](https://github.com/meister1378/Face-Pseudonymization) | 얼굴 가명처리 | MediaPipe, dlib |
-
-## 📋 DACON 참여 이력
-
-🏆 표시는 수상한 대회입니다.
-
-| 순위 | 대회 | 규모 |
-|:---:|---|---|
-| 🏆 **2등** | 서울시 평균 기온 예측 AI 해커톤 | 624팀 · 상위 0.3% |
-| 🏆 **3등** | 반도체 소자 이상 탐지 AI 경진대회 | 383팀 · 상위 0.7% |
-| 🏆 **4등** | SW중심대학 공동 AI 경진대회 (예선) | 192팀 · 상위 2% |
-| 🏆 **4등** | 코드 유사성 판단 시즌2 AI 경진대회 | 133팀 · 상위 3% |
-| 7등 | 2024 생명연구자원 AI활용 경진대회 | 940팀 · 상위 0.7% |
-| 8등 | 선물 배송 경로 최적화 경진대회 | 241팀 · 상위 3% |
-| 30등 | 대구 교통사고 피해 예측 AI 경진대회 | 942팀 · 상위 3% |
-| 14등 | 블랙박스 영상 기반 지능형 고의사고 분석 모델 AI 경진대회 | 319팀 · 상위 4% |
-| 22등 | HAI! Hecto AI Challenge (2025 하반기) — 채용 인재풀 등록 | 458팀 · 상위 4.8% |
-| 41등 | 제3회 국민대학교 AI빅데이터 분석 경진대회 | 961팀 · 상위 5% |
-
-<details>
-<summary>나머지 참여 이력 더보기</summary>
-<br/>
-
-| 순위 | 대회 | 규모 |
-|:---:|---|---|
-| 114등 | 제주 특산물 가격 예측 AI 경진대회 | 1,093팀 · 상위 10% |
-| 40등 | HD현대 AI Challenge | 330팀 · 상위 12% |
-| 29등 | SW중심대학 공동 AI 경진대회 (본선) | 77팀 · 상위 37% |
-| 57등 | 뉴스 기사 레이블 복구 해커톤 | 129팀 · 상위 44% |
-
-</details>

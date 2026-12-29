@@ -14,29 +14,39 @@
 
 🏆 표시는 수상한 대회입니다.
 
-| 순위 | 대회 | 규모 | 링크 |
-|:---:|---|---|:---:|
-| 🏆 **2등** | 서울시 평균 기온 예측 AI 해커톤 | 624팀 · 상위 0.3% | [🔗](https://dacon.io/competitions/official/236200/overview/description) |
-| 🏆 **3등** | 반도체 소자 이상 탐지 AI 경진대회 | 383팀 · 상위 0.7% | [🔗](https://dacon.io/competitions/official/236224/overview/description) |
-| 🏆 **4등** | SW중심대학 공동 AI 경진대회 (예선) | 192팀 · 상위 2% | [🔗](https://dacon.io/competitions/official/235902/overview/description) |
-| 🏆 **4등** | 코드 유사성 판단 시즌2 AI 경진대회 | 133팀 · 상위 3% | [🔗](https://dacon.io/competitions/official/236228/overview/description) |
-| 7등 | 2024 생명연구자원 AI활용 경진대회 | 940팀 · 상위 0.7% | [🔗](https://dacon.io/competitions/official/236355/overview/description) |
-| 8등 | 선물 배송 경로 최적화 경진대회 | 241팀 · 상위 3% | [🔗](https://dacon.io/competitions/official/236437/overview/description) |
-| 30등 | 대구 교통사고 피해 예측 AI 경진대회 | 942팀 · 상위 3% | [🔗](https://dacon.io/competitions/official/236193/overview/description) |
-| 14등 | 블랙박스 영상 기반 지능형 고의사고 분석 모델 AI 경진대회 | 319팀 · 상위 4% | [🔗](https://dacon.io/competitions/official/236753/overview/description) |
-| 22등 | HAI! Hecto AI Challenge (2025 하반기) — 채용 인재풀 등록 | 458팀 · 상위 4.8% | [🔗](https://dacon.io/competitions/official/236628/overview/description) |
-| 41등 | 제3회 국민대학교 AI빅데이터 분석 경진대회 | 961팀 · 상위 5% | [🔗](https://dacon.io/competitions/official/236619/overview/description) |
+<div align="center">
+
+<table>
+  <tr><th width="100">순위</th><th width="420">대회</th><th width="170">규모</th><th width="60">링크</th></tr>
+  <tr><td align="center">🏆 <b>2등</b></td><td>서울시 평균 기온 예측 AI 해커톤</td><td>624팀 · 상위 0.3%</td><td align="center"><a href="https://dacon.io/competitions/official/236200/overview/description">🔗</a></td></tr>
+  <tr><td align="center">🏆 <b>3등</b></td><td>반도체 소자 이상 탐지 AI 경진대회</td><td>383팀 · 상위 0.7%</td><td align="center"><a href="https://dacon.io/competitions/official/236224/overview/description">🔗</a></td></tr>
+  <tr><td align="center">🏆 <b>4등</b></td><td>SW중심대학 공동 AI 경진대회 (예선)</td><td>192팀 · 상위 2%</td><td align="center"><a href="https://dacon.io/competitions/official/235902/overview/description">🔗</a></td></tr>
+  <tr><td align="center">🏆 <b>4등</b></td><td>코드 유사성 판단 시즌2 AI 경진대회</td><td>133팀 · 상위 3%</td><td align="center"><a href="https://dacon.io/competitions/official/236228/overview/description">🔗</a></td></tr>
+  <tr><td align="center">7등</td><td>2024 생명연구자원 AI활용 경진대회</td><td>940팀 · 상위 0.7%</td><td align="center"><a href="https://dacon.io/competitions/official/236355/overview/description">🔗</a></td></tr>
+  <tr><td align="center">8등</td><td>선물 배송 경로 최적화 경진대회</td><td>241팀 · 상위 3%</td><td align="center"><a href="https://dacon.io/competitions/official/236437/overview/description">🔗</a></td></tr>
+  <tr><td align="center">30등</td><td>대구 교통사고 피해 예측 AI 경진대회</td><td>942팀 · 상위 3%</td><td align="center"><a href="https://dacon.io/competitions/official/236193/overview/description">🔗</a></td></tr>
+  <tr><td align="center">14등</td><td>블랙박스 영상 기반 지능형 고의사고 분석 모델 AI 경진대회</td><td>319팀 · 상위 4%</td><td align="center"><a href="https://dacon.io/competitions/official/236753/overview/description">🔗</a></td></tr>
+  <tr><td align="center">22등</td><td>HAI! Hecto AI Challenge (2025 하반기) — 채용 인재풀 등록</td><td>458팀 · 상위 4.8%</td><td align="center"><a href="https://dacon.io/competitions/official/236628/overview/description">🔗</a></td></tr>
+  <tr><td align="center">41등</td><td>제3회 국민대학교 AI빅데이터 분석 경진대회</td><td>961팀 · 상위 5%</td><td align="center"><a href="https://dacon.io/competitions/official/236619/overview/description">🔗</a></td></tr>
+</table>
+
+</div>
 
 <details>
 <summary>나머지 참여 이력 더보기</summary>
 <br/>
 
-| 순위 | 대회 | 규모 | 링크 |
-|:---:|---|---|:---:|
-| 114등 | 제주 특산물 가격 예측 AI 경진대회 | 1,093팀 · 상위 10% | [🔗](https://dacon.io/competitions/official/236176/overview/description) |
-| 40등 | HD현대 AI Challenge | 330팀 · 상위 12% | [🔗](https://dacon.io/competitions/official/236158/overview/description) |
-| 29등 | SW중심대학 공동 AI 경진대회 (본선) | 77팀 · 상위 37% | [🔗](https://dacon.io/competitions/official/235970/overview/description) |
-| 57등 | 뉴스 기사 레이블 복구 해커톤 | 129팀 · 상위 44% | [🔗](https://dacon.io/competitions/official/236159/overview/description) |
+<div align="center">
+
+<table>
+  <tr><th width="100">순위</th><th width="420">대회</th><th width="170">규모</th><th width="60">링크</th></tr>
+  <tr><td align="center">114등</td><td>제주 특산물 가격 예측 AI 경진대회</td><td>1,093팀 · 상위 10%</td><td align="center"><a href="https://dacon.io/competitions/official/236176/overview/description">🔗</a></td></tr>
+  <tr><td align="center">40등</td><td>HD현대 AI Challenge</td><td>330팀 · 상위 12%</td><td align="center"><a href="https://dacon.io/competitions/official/236158/overview/description">🔗</a></td></tr>
+  <tr><td align="center">29등</td><td>SW중심대학 공동 AI 경진대회 (본선)</td><td>77팀 · 상위 37%</td><td align="center"><a href="https://dacon.io/competitions/official/235970/overview/description">🔗</a></td></tr>
+  <tr><td align="center">57등</td><td>뉴스 기사 레이블 복구 해커톤</td><td>129팀 · 상위 44%</td><td align="center"><a href="https://dacon.io/competitions/official/236159/overview/description">🔗</a></td></tr>
+</table>
+
+</div>
 
 </details>
 

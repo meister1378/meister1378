@@ -17,7 +17,7 @@
 <div align="center">
 
 <table>
-  <tr><th width="180">순위</th><th width="340">대회</th><th width="170">규모</th><th width="60">링크</th></tr>
+  <tr><th width="100">순위</th><th width="490">대회</th><th width="170">규모</th><th width="60">링크</th></tr>
   <tr><td align="center">🏆 <b>2등</b></td><td>서울시 평균 기온 예측 AI 해커톤</td><td>624팀 · 상위 0.3%</td><td align="center"><a href="https://dacon.io/competitions/official/236200/overview/description">🔗</a></td></tr>
   <tr><td align="center">🏆 <b>3등</b></td><td>반도체 소자 이상 탐지 AI 경진대회</td><td>383팀 · 상위 0.7%</td><td align="center"><a href="https://dacon.io/competitions/official/236224/overview/description">🔗</a></td></tr>
   <tr><td align="center">🏆 <b>4등</b></td><td>SW중심대학 공동 AI 경진대회 (예선)</td><td>192팀 · 상위 2%</td><td align="center"><a href="https://dacon.io/competitions/official/235902/overview/description">🔗</a></td></tr>
@@ -25,8 +25,8 @@
   <tr><td align="center">7등</td><td>2024 생명연구자원 AI활용 경진대회</td><td>940팀 · 상위 0.7%</td><td align="center"><a href="https://dacon.io/competitions/official/236355/overview/description">🔗</a></td></tr>
   <tr><td align="center">8등</td><td>선물 배송 경로 최적화 경진대회</td><td>241팀 · 상위 3%</td><td align="center"><a href="https://dacon.io/competitions/official/236437/overview/description">🔗</a></td></tr>
   <tr><td align="center">30등</td><td>대구 교통사고 피해 예측 AI 경진대회</td><td>942팀 · 상위 3%</td><td align="center"><a href="https://dacon.io/competitions/official/236193/overview/description">🔗</a></td></tr>
-  <tr><td align="center">14등</td><td>블랙박스 영상 기반 지능형 고의사고 분석 모델 AI 경진대회</td><td>319팀 · 상위 4%</td><td align="center"><a href="https://dacon.io/competitions/official/236753/overview/description">🔗</a></td></tr>
-  <tr><td align="center">22등 · 채용 인재풀 등록</td><td>HAI! Hecto AI Challenge (2025 하반기)</td><td>458팀 · 상위 4.8%</td><td align="center"><a href="https://dacon.io/competitions/official/236628/overview/description">🔗</a></td></tr>
+  <tr><td align="center">14등</td><td>블랙박스 영상 기반 지능형 고의사고<br/>분석 모델 AI 경진대회</td><td>319팀 · 상위 4%</td><td align="center"><a href="https://dacon.io/competitions/official/236753/overview/description">🔗</a></td></tr>
+  <tr><td align="center">22등</td><td>HAI! Hecto AI Challenge (2025 하반기)<br/>— 채용 인재풀 등록</td><td>458팀 · 상위 4.8%</td><td align="center"><a href="https://dacon.io/competitions/official/236628/overview/description">🔗</a></td></tr>
   <tr><td align="center">41등</td><td>제3회 국민대학교 AI빅데이터 분석 경진대회</td><td>961팀 · 상위 5%</td><td align="center"><a href="https://dacon.io/competitions/official/236619/overview/description">🔗</a></td></tr>
 </table>
 
@@ -39,7 +39,7 @@
 <div align="center">
 
 <table>
-  <tr><th width="180">순위</th><th width="340">대회</th><th width="170">규모</th><th width="60">링크</th></tr>
+  <tr><th width="100">순위</th><th width="490">대회</th><th width="170">규모</th><th width="60">링크</th></tr>
   <tr><td align="center">114등</td><td>제주 특산물 가격 예측 AI 경진대회</td><td>1,093팀 · 상위 10%</td><td align="center"><a href="https://dacon.io/competitions/official/236176/overview/description">🔗</a></td></tr>
   <tr><td align="center">40등</td><td>HD현대 AI Challenge</td><td>330팀 · 상위 12%</td><td align="center"><a href="https://dacon.io/competitions/official/236158/overview/description">🔗</a></td></tr>
   <tr><td align="center">29등</td><td>SW중심대학 공동 AI 경진대회 (본선)</td><td>77팀 · 상위 37%</td><td align="center"><a href="https://dacon.io/competitions/official/235970/overview/description">🔗</a></td></tr>
@@ -60,12 +60,13 @@
 
 ## 🚀 Featured Projects
 
-| 프로젝트 | 내용 | 핵심 기술 |
-|---|---|---|
-| [**반도체 소자 이상탐지**](https://github.com/meister1378/Semiconductor-Unsupervised-Anomaly-Detection) | 결함 샘플이 거의 없는 공정에서 비지도 학습으로 이상 소자 탐지 | PatchCore, Isolation Forest |
-| [**실시간 열화상 복원 (UPFN)**](https://github.com/meister1378/UPFN) | 노이즈·모션 블러·조도 열화를 단일 추론으로 복원 + 렌즈 왜곡 보정 | Restormer, FiLM Prompt Conditioning |
-| [**블랙박스 영상 사고 분석**](https://github.com/meister1378/Car-Accident-Detection) | 재촬영 탐지 → 충돌·회피 분석 → 조향·가감속 탐지 3단계 파이프라인 | MViT, ConvNeXt, V-JEPA2 |
-| [**이미지·영상 딥페이크 탐지**](https://github.com/meister1378/Hecto_DeepFake_Detection) | 이미지와 영상에 남은 생성·조작 흔적 탐지 | Computer Vision |
-| [**OCR 모델 세대 교체**](https://github.com/meister1378/kocr-project) | 3단계 인식 파이프라인을 LoRA 파인튜닝 VL 모델 하나로 교체 | VL Model, LoRA |
-| [**Ontology Graph RAG**](https://github.com/meister1378/ontology-graph-RAG) | 지식 그래프 기반 RAG 모델 | Knowledge Graph, RAG |
-| [**Face Pseudonymization**](https://github.com/meister1378/Face-Pseudonymization) | 얼굴 가명처리 | MediaPipe, dlib |
+<table>
+  <tr><th width="230">프로젝트</th><th width="380">내용</th><th width="210">핵심 기술</th></tr>
+  <tr><td><a href="https://github.com/meister1378/Semiconductor-Unsupervised-Anomaly-Detection"><b>반도체&nbsp;소자&nbsp;이상탐지</b></a></td><td>결함&nbsp;샘플이&nbsp;거의&nbsp;없는&nbsp;공정에서<br/>비지도&nbsp;학습으로&nbsp;이상&nbsp;소자&nbsp;탐지</td><td>PatchCore<br/>Isolation&nbsp;Forest</td></tr>
+  <tr><td><a href="https://github.com/meister1378/UPFN"><b>실시간&nbsp;열화상&nbsp;복원<br/>(UPFN)</b></a></td><td>노이즈·모션&nbsp;블러·조도&nbsp;열화를<br/>단일&nbsp;추론으로&nbsp;복원&nbsp;+&nbsp;렌즈&nbsp;왜곡&nbsp;보정</td><td>Restormer<br/>FiLM&nbsp;Prompt&nbsp;Conditioning</td></tr>
+  <tr><td><a href="https://github.com/meister1378/Car-Accident-Detection"><b>블랙박스&nbsp;영상&nbsp;사고&nbsp;분석</b></a></td><td>재촬영&nbsp;탐지&nbsp;→&nbsp;충돌·회피&nbsp;분석&nbsp;→<br/>조향·가감속&nbsp;탐지&nbsp;3단계&nbsp;파이프라인</td><td>MViT,&nbsp;ConvNeXt,&nbsp;V-JEPA2</td></tr>
+  <tr><td><a href="https://github.com/meister1378/Hecto_DeepFake_Detection"><b>이미지·영상&nbsp;딥페이크&nbsp;탐지</b></a></td><td>이미지와&nbsp;영상에&nbsp;남은&nbsp;생성·조작&nbsp;흔적&nbsp;탐지</td><td>Computer&nbsp;Vision</td></tr>
+  <tr><td><a href="https://github.com/meister1378/kocr-project"><b>OCR&nbsp;모델&nbsp;세대&nbsp;교체</b></a></td><td>3단계&nbsp;인식&nbsp;파이프라인을<br/>LoRA&nbsp;파인튜닝&nbsp;VL&nbsp;모델&nbsp;하나로&nbsp;교체</td><td>VL&nbsp;Model,&nbsp;LoRA</td></tr>
+  <tr><td><a href="https://github.com/meister1378/ontology-graph-RAG"><b>Ontology&nbsp;Graph&nbsp;RAG</b></a></td><td>지식&nbsp;그래프&nbsp;기반&nbsp;RAG&nbsp;모델</td><td>Knowledge&nbsp;Graph,&nbsp;RAG</td></tr>
+  <tr><td><a href="https://github.com/meister1378/Face-Pseudonymization"><b>Face&nbsp;Pseudonymization</b></a></td><td>얼굴&nbsp;가명처리</td><td>MediaPipe,&nbsp;dlib</td></tr>
+</table>
